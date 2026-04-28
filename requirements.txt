@@ -1,0 +1,6 @@
+streamlit
+pandas
+pulp
+numpy
+matplotlib.pyplot
+matplotlib
